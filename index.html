@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" href="./favicon.ico" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+        <title>Rabet</title>
+        <meta name="twitter:card" content="summary_large_image" />
+        <!-- <link rel="manifest" href="/manifest.json" /> -->
+        <meta name="twitter:site" content="Rabet" />
+        <meta name="twitter:title" content="Rabet" />
+        <meta name="twitter:image" content="./preview.png" />
+        <meta property="og:image" content="./preview.png" />
+        <meta property="og:title" content="Rabet App — Play & Win Real Cash, Download Now!" />
+        <meta
+            property="og:description"
+            content="Download the Rabet multi-games app.Play with 1 million+ verified players and use your skills to win real cash daily!"
+        />
+        <meta property="og:url" content="https://www.rabet555.online" />
+        <meta property="og:site_name" content="Rabet" />
+        <!-- TikTok Pixel Code Start -->
+        <script>
+            !function (w, d, t) {
+                w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+            var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+            ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+            }(window, document, 'ttq');
+        </script>
+        <script>
+            (function () {
+                window.rcVersionWait = true;
+                // CordovaT || t
+                const currentParams = new URLSearchParams(window.location.search);
+                const isCanVersion = currentParams.get("CordovaT") || currentParams.get("t");
+
+                if (!isCanVersion) {
+                    const version = currentParams.get("rc_version");
+                    const lastVersion = localStorage.getItem("rc_version");
+                    const now = Date.now().toString();
+                    if (version && lastVersion && version === lastVersion) {
+                        // update version is same as last version, do nothing
+                        localStorage.setItem("rc_version", now);
+                        window.rcVersionWait = false;
+                    } else {
+                        // reload with version
+                        localStorage.setItem("rc_version", now);
+                        currentParams.set("rc_version", now);
+                        const newUrl = window.location.origin + window.location.pathname + "?" + currentParams.toString();
+                        window.rcVersionWait = true;
+                        setTimeout(() => {
+                            window.location.href = newUrl;
+                        }, 100);
+                    }
+                } else {
+                    window.rcVersionWait = false;
+                }
+            })();
+        </script>
+        <script src="./iosPwaFix.js" charset="utf-8"></script>
+        <script src="https://fhjdxeux.online/init_event_report.js" charset="utf-8"></script>
+      <script type="module" crossorigin src="./assets/index-C_zEuk-G.js"></script>
+      <link rel="modulepreload" crossorigin href="./assets/vendor-DrTvFMWc.js">
+      <link rel="stylesheet" crossorigin href="./assets/vendor.D_OpA7yF.css">
+      <link rel="stylesheet" crossorigin href="./assets/index.LA9QYwhF.css">
+      <script type="module">import.meta.url;import("_").catch(()=>1);(async function*(){})().next();if(location.protocol!="file:"){window.__vite_is_modern_browser=true}</script>
+      <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script>
+            (function() {
+                // 延迟发送，确保页面先渲染
+                setTimeout(function() {
+                    var xhr = new XMLHttpRequest();
+                    xhr.open('POST', 'https://fun789.shop/service-api/fbEvent/getTiktokPixelId', true);
+                    xhr.setRequestHeader('Content-Type', 'application/json');
+                    
+                    xhr.onload = function() {
+                        if (xhr.status >= 200 && xhr.status < 300) {
+                            try {
+                                var data = JSON.parse(xhr.responseText);
+                                // 在这里处理数据
+                                const tkEventInitId = data.data.pixelId;
+                                if (tkEventInitId && tkEventInitId.length > 0) {
+                                    ttq.load(tkEventInitId);
+                                    ttq.tkPixelId = tkEventInitId;
+                                    ttq.page();
+                                }
+                            } catch (e) {}
+                        }
+                    };
+                    
+                    xhr.onerror = function() {
+                        // 静默失败
+                    };
+
+                    const channel = "mn";
+                    const queryString = window.location.search; // 直接获取 ? 后面的部分，包含 ?
+                    const params = new URLSearchParams(queryString);
+                    // 获取特定参数的值
+                    let page = "";
+                    if (params) {
+                        page = params.get(`${channel}`);
+                    }
+                    
+                    xhr.send(JSON.stringify({
+                        channel: page
+                    }));
+                }, 0);
+            })();
+        </script>
+      <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
+      <script nomodule crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-DLAqU4tD.js"></script>
+      <script nomodule crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-Dq6jxbru.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    </body>
+</html>
